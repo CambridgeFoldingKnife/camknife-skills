@@ -1,0 +1,162 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2025-04-30",
+  "repository": "https://github.com/JimLiu/camknife-skills",
+  "skills": [
+    {
+      "name": "baoyu-cover-image",
+      "display_name": "Cover Image Generator",
+      "description": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects.",
+      "version": "1.56.2",
+      "category": "Image Generation",
+      "path": "skills/baoyu-cover-image",
+      "triggers": [
+        "generate cover image",
+        "create article cover",
+        "make cover",
+        "封面生成",
+        "生成封面"
+      ],
+      "metadata": {
+        "openclaw": {
+          "homepage": "https://github.com/JimLiu/camknife-skills/tree/main/skills/baoyu-cover-image",
+          "requires": {
+            "anyBins": ["bun", "npx"]
+          }
+        },
+        "runtime": "python",
+        "backends": ["jimeng", "qwen-wanxiang", "codex-imagegen"]
+      },
+      "author": "JimLiu (宝玉)",
+      "tags": ["image", "cover", "design", "ai-generation"]
+    },
+    {
+      "name": "baoyu-post-to-wechat",
+      "display_name": "WeChat Publisher",
+      "description": "Posts content to WeChat Official Account (微信公众号) via API or Chrome CDP. Supports article posting (文章) with HTML, markdown, or plain text input, and image-text posting (贴图) with multiple images.",
+      "version": "1.56.1",
+      "category": "Content Publishing",
+      "path": "skills/baoyu-post-to-wechat",
+      "triggers": [
+        "发布公众号",
+        "post to wechat",
+        "微信公众号",
+        "贴图",
+        "图文",
+        "文章"
+      ],
+      "metadata": {
+        "openclaw": {
+          "homepage": "https://github.com/JimLiu/camknife-skills/tree/main/skills/baoyu-post-to-wechat",
+          "requires": {
+            "anyBins": ["bun", "npx"]
+          }
+        },
+        "runtime": "typescript",
+        "methods": ["api", "browser-cdp"]
+      },
+      "author": "JimLiu (宝玉)",
+      "tags": ["wechat", "publishing", "social-media", "content"]
+    },
+    {
+      "name": "karpathy-wiki",
+      "display_name": "Karpathy Wiki System",
+      "description": "LLM-driven personal knowledge management system based on Andrej Karpathy's LLM Wiki pattern. Four-stage pipeline: Ingest → Compile → Query → Lint. Obsidian-first with bidirectional linking.",
+      "version": "2.0.0",
+      "category": "Knowledge Management",
+      "path": "skills/andrej-karpathy-wiki-skills",
+      "triggers": [
+        "ingest",
+        "compile",
+        "query",
+        "lint",
+        "init wiki",
+        "knowledge base",
+        "karpathy wiki"
+      ],
+      "metadata": {
+        "openclaw": {
+          "homepage": "https://github.com/JimLiu/camknife-skills/tree/main/skills/andrej-karpathy-wiki-skills",
+          "requires": {
+            "anyBins": ["obsidian", "python"]
+          }
+        },
+        "runtime": "bash/python",
+        "integrations": ["obsidian"]
+      },
+      "author": "Andrej Karpathy pattern, adapted by JimLiu",
+      "tags": ["knowledge", "wiki", "obsidian", "research", "notes"]
+    },
+    {
+      "name": "jimeng-cover",
+      "display_name": "Jimeng Cover Generator",
+      "description": "Generates cover images using Jimeng (即梦) AI from prompt files via bundled script. Optimized for Chinese image generation with Volcengine API.",
+      "version": "1.0.0",
+      "category": "Image Generation",
+      "path": "skills/jimeng-cover",
+      "triggers": [
+        "jimeng",
+        "即梦",
+        "即梦生图",
+        "用即梦生图"
+      ],
+      "metadata": {
+        "openclaw": {
+          "homepage": "https://github.com/JimLiu/camknife-skills/tree/main/skills/jimeng-cover",
+          "requires": {
+            "anyBins": ["python"]
+          }
+        },
+        "runtime": "python",
+        "backend": "jimeng"
+      },
+      "author": "JimLiu",
+      "tags": ["image", "jimeng", "cover", "chinese-ai"]
+    }
+  ],
+  "categories": {
+    "Image Generation": {
+      "description": "Skills for generating images, covers, and visual content",
+      "icon": "🎨"
+    },
+    "Content Publishing": {
+      "description": "Skills for publishing to social media and content platforms",
+      "icon": "📢"
+    },
+    "Knowledge Management": {
+      "description": "Skills for organizing, compiling, and querying knowledge",
+      "icon": "🧠"
+    },
+    "General": {
+      "description": "General purpose utilities and tools",
+      "icon": "🛠️"
+    }
+  },
+  "installation": {
+    "global": "npm install -g camknife-skills",
+    "npx": "npx camknife-skills <command>",
+    "bun": "bunx camknife-skills <command>"
+  },
+  "agent_compatibility": {
+    "openclaw": {
+      "supported": true,
+      "discovery": "registry.json",
+      "installation": "auto"
+    },
+    "cline": {
+      "supported": true,
+      "installation": "manual",
+      "instructions": "Copy skill directory to .cline/skills/"
+    },
+    "cursor": {
+      "supported": true,
+      "installation": "manual",
+      "instructions": "Copy skill directory to .cursor/skills/"
+    },
+    "trae": {
+      "supported": true,
+      "installation": "manual",
+      "instructions": "Copy skill directory to .trae/skills/"
+    }
+  }
+}

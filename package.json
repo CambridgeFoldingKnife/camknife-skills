@@ -1,0 +1,54 @@
+{
+  "name": "camknife-skills",
+  "version": "1.0.0",
+  "description": "A collection of AI agent skills for content creation, image generation, and knowledge management",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "camknife": "./dist/cli.js",
+    "camknife-skills": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "bun build ./src/cli.ts --outdir ./dist --target node",
+    "dev": "bun run src/cli.ts",
+    "install-skill": "bun run src/cli.ts install",
+    "list": "bun run src/cli.ts list",
+    "setup": "bun run src/cli.ts setup"
+  },
+  "keywords": [
+    "ai-agent",
+    "skills",
+    "mcp",
+    "openclaw",
+    "cover-image",
+    "wechat",
+    "knowledge-base",
+    "agent-tools"
+  ],
+  "author": "JimLiu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JimLiu/camknife-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JimLiu/camknife-skills/issues"
+  },
+  "homepage": "https://github.com/JimLiu/camknife-skills#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "bun": ">=1.0.0"
+  },
+  "files": [
+    "dist/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
