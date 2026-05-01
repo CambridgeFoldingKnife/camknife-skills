@@ -4,39 +4,41 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Bun](https://img.shields.io/badge/Bun-1.0+-black?logo=bun)](https://bun.sh)
 
-A curated collection of AI agent skills for content creation, image generation, and knowledge management. Designed to work seamlessly with OpenClaw, Cline, Cursor, Trae, and other AI agent platforms.
+一个精心策划的 AI Agent 技能集合，用于内容创作、图像生成和知识管理。专为与 OpenClaw、Cline、Cursor、Trae 和其他 AI Agent 平台无缝协作而设计。
 
-> **Camknife** = Content + AI + Multi-tool Knowledge Workflow
+> **Camknife** = Content（内容）+ AI + Multi-tool Knowledge Workflow（多工具知识工作流）
+
+[English](README.en.md) | 简体中文
 
 ---
 
-## 📦 Installation
+## 📦 安装
 
-### Using npx (Recommended)
+### 使用 npx（推荐）
 
 ```bash
-# List all available skills
+# 列出所有可用技能
 npx camknife-skills list
 
-# Get info about a specific skill
+# 查看特定技能详情
 npx camknife-skills info baoyu-cover-image
 
-# Install a skill to your project
+# 安装技能到项目
 npx camknife-skills install baoyu-cover-image ./my-skills
 ```
 
-### Using Bun
+### 使用 Bun
 
 ```bash
-# Bun users can use bunx for faster execution
+# Bun 用户可以使用 bunx 更快执行
 bunx camknife-skills list
 
-# Or install globally
+# 或全局安装
 bun install -g camknife-skills
 camknife-skills list
 ```
 
-### Using npm
+### 使用 npm
 
 ```bash
 npm install -g camknife-skills
@@ -45,75 +47,75 @@ camknife-skills list
 
 ---
 
-## 🎯 Available Skills
+## 🎯 可用技能
 
-### 🎨 Image Generation
+### 🎨 图像生成
 
-| Skill | Description | Version |
-|-------|-------------|---------|
-| [baoyu-cover-image](./skills/baoyu-cover-image) | Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. | 1.56.2 |
-| [jimeng-cover](./skills/jimeng-cover) | Generates cover images using Jimeng (即梦) AI from prompt files. Optimized for Chinese image generation with Volcengine API. | 1.0.0 |
+| 技能 | 描述 | 版本 |
+|------|-------------|---------|
+| [baoyu-cover-image](./skills/baoyu-cover-image) | 使用 5 个维度（类型、调色板、渲染风格、文字、氛围）生成文章封面图片，结合 11 种调色板和 7 种渲染风格。支持电影级 (2.35:1)、宽屏 (16:9) 和正方形 (1:1) 比例。 | 1.56.2 |
+| [jimeng-cover](./skills/jimeng-cover) | 使用即梦 AI 从提示词文件生成封面图片。针对中文图像生成和 Volcengine API 优化。 | 1.0.0 |
 
-### 📢 Content Publishing
+### 📢 内容发布
 
-| Skill | Description | Version |
-|-------|-------------|---------|
-| [baoyu-post-to-wechat](./skills/baoyu-post-to-wechat) | Posts content to WeChat Official Account (微信公众号) via API or Chrome CDP. Supports article posting (文章) with HTML, markdown, or plain text input, and image-text posting (贴图) with multiple images. | 1.56.1 |
+| 技能 | 描述 | 版本 |
+|------|-------------|---------|
+| [baoyu-post-to-wechat](./skills/baoyu-post-to-wechat) | 通过 API 或 Chrome CDP 发布内容到微信公众号。支持文章发布（HTML、Markdown 或纯文本输入）和图文发布（多张图片）。 | 1.56.1 |
 
-### 🧠 Knowledge Management
+### 🧠 知识管理
 
-| Skill | Description | Version |
-|-------|-------------|---------|
-| [karpathy-wiki](./skills/andrej-karpathy-wiki-skills) | LLM-driven personal knowledge management system based on Andrej Karpathy's LLM Wiki pattern. Four-stage pipeline: Ingest → Compile → Query → Lint. Obsidian-first with bidirectional linking. | 2.0.0 |
+| 技能 | 描述 | 版本 |
+|------|-------------|---------|
+| [karpathy-wiki](./skills/andrej-karpathy-wiki-skills) | 基于 Andrej Karpathy 的 LLM Wiki 模式的 LLM 驱动个人知识管理系统。四阶段流水线：采集 → 编译 → 查询 → 检查。优先支持 Obsidian 双向链接。 | 2.0.0 |
 
 ---
 
-## 🚀 Quick Start
+## 🚀 快速开始
 
-### 1. Browse Available Skills
+### 1. 浏览可用技能
 
 ```bash
 npx camknife-skills list
 ```
 
-Output:
+输出：
 ```
 ════════════════════════════════════════════════════════════
-  Available Skills
+  可用技能
 ════════════════════════════════════════════════════════════
 
 
-📁 Image Generation
+📁 图像生成
 ──────────────────────────────────────────────────
   🔹 baoyu-cover-image v1.56.2
-     Generates article cover images with 5 dimensions...
+     使用 5 个维度生成文章封面图片...
   🔹 jimeng-cover v1.0.0
-     Generates cover images using Jimeng (即梦) AI...
+     使用即梦 AI 生成封面图片...
 
-📁 Content Publishing
+📁 内容发布
 ──────────────────────────────────────────────────
   🔹 baoyu-post-to-wechat v1.56.1
-     Posts content to WeChat Official Account...
+     发布内容到微信公众号...
 
-📁 Knowledge Management
+📁 知识管理
 ──────────────────────────────────────────────────
   🔹 karpathy-wiki v2.0.0
-     LLM-driven personal knowledge management system...
+     LLM 驱动个人知识管理系统...
 
-Total: 4 skills
+总计: 4 个技能
 ```
 
-### 2. Install a Skill
+### 2. 安装技能
 
 ```bash
-# Install to default .skills directory
+# 安装到默认 .skills 目录
 npx camknife-skills install baoyu-cover-image
 
-# Install to custom directory
+# 安装到自定义目录
 npx camknife-skills install baoyu-cover-image ./my-custom-skills
 ```
 
-### 3. Install All Skills
+### 3. 安装所有技能
 
 ```bash
 npx camknife-skills install-all
@@ -121,63 +123,63 @@ npx camknife-skills install-all
 
 ---
 
-## 🤖 Agent Platform Compatibility
+## 🤖 Agent 平台兼容性
 
-| Platform | Status | Installation Method |
+| 平台 | 状态 | 安装方式 |
 |----------|--------|---------------------|
-| **OpenClaw** | ✅ Full Support | Auto-discovery via `registry.json` |
-| **Cline** | ✅ Supported | Manual: Copy to `.cline/skills/` |
-| **Cursor** | ✅ Supported | Manual: Copy to `.cursor/skills/` |
-| **Trae** | ✅ Supported | Manual: Copy to `.trae/skills/` |
-| **Roo Code** | ✅ Supported | Manual: Copy skill directory |
+| **OpenClaw** | ✅ 完整支持 | 通过 `registry.json` 自动发现 |
+| **Cline** | ✅ 支持 | 手动：复制到 `.cline/skills/` |
+| **Cursor** | ✅ 支持 | 手动：复制到 `.cursor/skills/` |
+| **Trae** | ✅ 支持 | 手动：复制到 `.trae/skills/` |
+| **Roo Code** | ✅ 支持 | 手动：复制技能目录 |
 
-### Using with OpenClaw
+### 与 OpenClaw 一起使用
 
-OpenClaw automatically discovers skills from this registry. Just reference the skill by name:
+OpenClaw 自动从这个注册表发现技能。只需引用技能名称：
 
 ```yaml
-# In your OpenClaw workflow
+# 在你的 OpenClaw 工作流中
 skills:
   - name: baoyu-cover-image
-    trigger: "generate cover image"
+    trigger: "生成封面图片"
 ```
 
-### Using with Cline / Cursor / Trae
+### 与 Cline / Cursor / Trae 一起使用
 
 ```bash
-# 1. Install the skill
+# 1. 安装技能
 npx camknife-skills install baoyu-cover-image ./.cline/skills
 
-# 2. The agent will automatically detect and load SKILL.md
+# 2. Agent 会自动检测并加载 SKILL.md
 ```
 
 ---
 
-## 📁 Skill Structure
+## 📁 技能结构
 
-Each skill follows a standardized structure:
+每个技能遵循标准化结构：
 
 ```
 skills/
-└── {skill-name}/
-    ├── SKILL.md              # Main skill definition (REQUIRED)
-    ├── scripts/              # Implementation scripts
+└── {技能名称}/
+    ├── SKILL.md              # 主要技能定义（必需）
+    ├── scripts/              # 实现脚本
     │   ├── generate.py
     │   └── helpers.ts
-    ├── references/           # Documentation and guides
+    ├── references/           # 文档和指南
     │   ├── config/
     │   ├── workflow/
     │   └── api-reference.md
-    └── assets/               # Templates and static files
+    └── assets/               # 模板和静态文件
         └── templates/
 ```
 
-### SKILL.md Format
+### SKILL.md 格式
 
 ```markdown
 ---
-name: skill-name
-description: Brief description of what this skill does
+name: 技能名称
+description: 简要描述此技能的作用
 version: 1.0.0
 metadata:
   openclaw:
@@ -186,43 +188,47 @@ metadata:
       anyBins: [bun, npx]
 ---
 
-# Skill Title
+# 技能标题
 
-## User Input Tools
+## 用户输入工具
 ...
 
-## Workflow
+## 工作流
 ...
 
-## Options
+## 选项
 ...
 ```
 
 ---
 
-## 🛠️ Creating Your Own Skill
+## 🛠️ 创建你自己的技能
 
-Want to contribute a skill? Follow these guidelines:
+想要贡献技能？遵循以下指南：
 
-### 1. Skill Directory Structure
+### 1. 技能目录结构
 
 ```bash
 mkdir skills/my-skill
 cd skills/my-skill
 
-# Create SKILL.md with frontmatter
+# 创建带 frontmatter 的 SKILL.md
 touch SKILL.md
 
-# Add implementation
+# 添加实现
 touch scripts/run.ts
 ```
 
-### 2. SKILL.md Template
+### 2. SKILL.md 模板
 
 ```markdown
 ---
 name: my-skill
-description: What this skill does and when to use it
+description: 此技能的作用和触发时机
+triggers:
+  - "触发词1"
+  - "触发词2"
+  - "trigger word"
 version: 1.0.0
 metadata:
   openclaw:
@@ -231,143 +237,143 @@ metadata:
       anyBins: [bun, node]
 ---
 
-# My Skill
+# 我的技能
 
-## User Input Tools
-When this skill prompts the user, follow this tool-selection rule...
+## 用户输入工具
+当此技能提示用户时，遵循以下工具选择规则...
 
-## Workflow
-Step-by-step instructions for the agent...
+## 工作流
+代理的分步说明...
 
-## Options
-| Option | Description |
+## 选项
+| 选项 | 描述 |
 |--------|-------------|
-| --flag | Description |
+| --flag | 描述 |
 
-## References
-Link to reference docs...
+## 参考资料
+参考文档链接...
 ```
 
-### 3. Submit a PR
+### 3. 提交 PR
 
-1. Fork this repository
-2. Add your skill to `skills/`
-3. Update `registry.json` with your skill's metadata
-4. Submit a pull request
+1. Fork 此仓库
+2. 添加你的技能到 `skills/`
+3. 更新 `registry.json` 添加你的技能元数据
+4. 提交 Pull Request
 
 ---
 
-## 📝 CLI Reference
+## 📝 CLI 参考
 
-### Commands
+### 命令
 
-| Command | Description |
+| 命令 | 描述 |
 |---------|-------------|
-| `list` | List all available skills |
-| `info <skill>` | Show detailed information about a skill |
-| `install <skill> [dir]` | Install a skill to target directory |
-| `install-all [dir]` | Install all skills |
-| `registry` | Preview the registry.json |
-| `help` | Show help message |
+| `list` | 列出所有可用技能 |
+| `info <技能名>` | 显示技能详细信息 |
+| `install <技能名> [目录]` | 安装技能到目标目录 |
+| `install-all [目录]` | 安装所有技能 |
+| `registry` | 预览 registry.json |
+| `help` | 显示帮助信息 |
 
-### Examples
+### 示例
 
 ```bash
-# Get help
+# 获取帮助
 npx camknife-skills help
 
-# List skills
+# 列出技能
 npx camknife-skills list
 
-# Show skill details
+# 显示技能详情
 npx camknife-skills info baoyu-cover-image
 
-# Install to current project
+# 安装到当前项目
 npx camknife-skills install baoyu-cover-image
 
-# Install to specific directory
+# 安装到特定目录
 npx camknife-skills install baoyu-cover-image ./custom/path
 
-# Install all skills
+# 安装所有技能
 npx camknife-skills install-all ./my-skills
 ```
 
 ---
 
-## 🔧 Requirements
+## 🔧 环境要求
 
-### For Users
+### 用户端
 
 - **Node.js**: >= 18.0.0
-- **Bun**: >= 1.0.0 (recommended for faster execution)
+- **Bun**: >= 1.0.0（推荐更快执行）
 
-### For Individual Skills
+### 单个技能要求
 
-Each skill may have its own requirements:
+每个技能可能有其自身要求：
 
-| Skill | Requirements |
+| 技能 | 要求 |
 |-------|-------------|
-| baoyu-cover-image | Python 3.10+, Optional: Bun |
-| baoyu-post-to-wechat | Bun 1.0+, Chrome (for CDP mode) |
-| karpathy-wiki | Python 3.10+, Obsidian |
-| jimeng-cover | Python 3.10+, volcengine SDK |
+| baoyu-cover-image | Python 3.10+，可选：Bun |
+| baoyu-post-to-wechat | Bun 1.0+，Chrome（用于 CDP 模式） |
+| karpathy-wiki | Python 3.10+，Obsidian |
+| jimeng-cover | Python 3.10+，volcengine SDK |
 
 ---
 
-## 🤝 Contributing
+## 🤝 贡献
 
-We welcome contributions! Please see our [Contributing Guide](./CONTRIBUTING.md) for details.
+我们欢迎贡献！详情请参阅我们的[贡献指南](./CONTRIBUTING.md)。
 
-### Ways to Contribute
+### 贡献方式
 
-- 🐛 Report bugs
-- 💡 Suggest new skills
-- 📝 Improve documentation
-- 🔧 Submit bug fixes
-- ✨ Add new skills
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
-
-Individual skills may have their own licenses - check each skill's directory for details.
+- 🐛 报告 bug
+- 💡 建议新技能
+- 📝 改进文档
+- 🔧 提交 bug 修复
+- ✨ 添加新技能
 
 ---
 
-## 🙏 Acknowledgments
+## 📄 许可证
 
-- **Andrej Karpathy** - For the LLM Wiki pattern that inspired the knowledge management skill
-- **宝玉 (JimLiu)** - For creating the original baoyu-skills collection
-- **OpenClaw Team** - For the skill specification and ecosystem
-- **Contributors** - Thanks to all who have contributed skills and improvements
+本项目采用 MIT 许可证 - 详情请参阅 [LICENSE](./LICENSE) 文件。
 
----
-
-## 📬 Support
-
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/JimLiu/camknife-skills/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/JimLiu/camknife-skills/discussions)
-- 📧 **Email**: Create an issue for private inquiries
+各个技能可能有自己的许可证 - 请查看每个技能目录了解详情。
 
 ---
 
-## 🔮 Roadmap
+## 🙏 致谢
 
-- [ ] Add more image generation skills (Midjourney, DALL-E, Stable Diffusion)
-- [ ] Add social media publishing skills (Twitter, LinkedIn, Xiaohongshu)
-- [ ] Add code generation and refactoring skills
-- [ ] Create a web UI for skill browsing
-- [ ] Add skill testing framework
-- [ ] Support for skill versioning and auto-updates
+- **Andrej Karpathy** - 提出 LLM Wiki 模式启发知识管理技能
+- **宝玉 (JimLiu)** - 创建原始 baoyu-skills 集合
+- **OpenClaw 团队** - 提供技能规范和生态系统
+- **贡献者** - 感谢所有贡献技能和改进的人
+
+---
+
+## 📬 支持
+
+- 🐛 **Bug 报告**: [GitHub Issues](https://github.com/JimLiu/camknife-skills/issues)
+- 💬 **讨论**: [GitHub Discussions](https://github.com/JimLiu/camknife-skills/discussions)
+- 📧 **邮件**: 如需私人咨询，请先创建 issue
+
+---
+
+## 🔮 路线图
+
+- [ ] 添加更多图像生成技能（Midjourney、DALL-E、Stable Diffusion）
+- [ ] 添加社交媒体发布技能（Twitter、LinkedIn、小红书）
+- [ ] 添加代码生成和重构技能
+- [ ] 创建技能浏览的 Web UI
+- [ ] 添加技能测试框架
+- [ ] 支持技能版本控制和自动更新
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by the AI agent community**
+**由 AI Agent 社区用 ❤️ 制作**
 
-[⭐ Star us on GitHub](https://github.com/JimLiu/camknife-skills) • [📖 Documentation](https://github.com/JimLiu/camknife-skills#readme) • [🐛 Report Issue](https://github.com/JimLiu/camknife-skills/issues)
+[⭐ GitHub 上 Star 我们](https://github.com/JimLiu/camknife-skills) • [📖 文档](https://github.com/JimLiu/camknife-skills#readme) • [🐛 报告问题](https://github.com/JimLiu/camknife-skills/issues)
 
 </div>
